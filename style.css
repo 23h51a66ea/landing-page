@@ -1,0 +1,156 @@
+*{
+    margin:1px;
+    padding:1px;
+    box-sizing:border-box;
+    font-family:Segoe UI, sans-serif;
+}
+
+/* Navbar */
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    background:#0f172a;
+    color:white;
+}
+
+.navbar nav a{
+    margin:0 15px;
+    text-decoration:none;
+    color:white;
+    font-weight:500;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:bold;
+}
+
+.btn{
+    background: rgba(75, 133, 231, 0.91);
+    border:none;
+    padding:10px 20px;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+
+/* Hero Section */
+
+.hero{
+    height:90vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    background:linear-gradient(to right, #ffffff,#06b6d4);
+    color:white;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:50px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:18px;
+    margin-bottom:25px;
+    max-width:500px;
+}
+
+.hero-buttons button{
+    margin:10px;
+}
+
+/* Buttons */
+
+.primary-btn{
+    background:white;
+    color:#0f172a;
+    border:none;
+    padding:12px 25px;
+    border-radius:6px;
+    font-weight:600;
+    cursor:pointer;
+}
+
+.secondary-btn{
+    background:transparent;
+    border:2px solid white;
+    color:white;
+    padding:12px 25px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+
+/* Features */
+
+.features{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:80px 40px;
+    background: #273129;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    width:260px;
+    text-align:center;
+    border-radius:10px;
+    box-shadow:0 6px 15px rgba(0,0,0,0.1);
+}
+
+
+/* About */
+
+.about{
+    padding:80px 20px;
+    text-align:center;
+}
+
+.about-text{
+    max-width:600px;
+    margin:auto;
+}
+
+.about h2{
+    font-size:32px;
+    margin-bottom:20px;
+}
+
+.about p{
+    margin-bottom:25px;
+    color:#555;
+}
+
+
+/* CTA */
+
+.cta{
+    background:#3b82f6;
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+.cta h2{
+    font-size:32px;
+    margin-bottom:15px;
+}
+
+
+/* Footer */
+
+footer{
+    background:#0f172a;
+    color: #1b1919;
+    text-align:center;
+    padding:20px;
+}
